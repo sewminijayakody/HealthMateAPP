@@ -1,0 +1,9 @@
+﻿-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-dontwarn kotlinx.coroutines.**
+-keep class com.google.gson.** { *; }
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn com.google.android.play.core.**
+-keep class com.google.android.play.core.** { *; }
